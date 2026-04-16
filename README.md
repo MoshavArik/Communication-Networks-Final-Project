@@ -16,4 +16,4 @@ Full documentation of the project, including detailed run instructions, Wireshar
 
 ### Author
 
-Created by **Arik Moshav**
+Created by **Arik Moshav** and **Amit Haphiloni**
